@@ -24,7 +24,7 @@ module tb_Mapper;
     wire [WIDTH-1:0] o_lane_0,  o_lane_1,  o_lane_2,  o_lane_3;
     wire [WIDTH-1:0] o_lane_4,  o_lane_5,  o_lane_6,  o_lane_7;
     wire [WIDTH-1:0] o_lane_8,  o_lane_9,  o_lane_10, o_lane_11;
-    wire [WIDTH-1:0] o_lane_12, o_lane_13, o_lane_14, o_lane_15
+    wire [WIDTH-1:0] o_lane_12, o_lane_13, o_lane_14, o_lane_15;
 
     //============================================================
     // Monitoring Signals
